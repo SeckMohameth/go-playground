@@ -32,4 +32,10 @@ func main() {
 	num1 = 10 // reassigning a new value to num1. Don't need := because num1 is already declared
 	fmt.Println(num1, num2, noValue)
 
+	// can't change
+	const pi = 3.14 // constant value that cannot be changed
+	fmt.Println(pi)
+
+	learnForLoops()
+
 }
